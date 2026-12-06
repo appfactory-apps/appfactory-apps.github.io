@@ -45,7 +45,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 <tr><td>Tray schedule (tray number, start dates, days per tray)</td><td>Your iPhone</td><td>No</td></tr>
 <tr><td>Smile photos and time-lapse videos</td><td>Your iPhone</td><td>No</td></tr>
 <tr><td>Face position used to line up photos</td><td>Processed on your iPhone only, not stored</td><td>No</td></tr>
-<tr><td>Purchase and subscription status</td><td>Apple and RevenueCat (our subscription service)</td><td>Yes, without your name or email</td></tr>
+<tr><td>Purchase and subscription status</td><td>Apple</td><td>Only as Apple sales totals, without your name or email</td></tr>
 <tr><td>Support emails you choose to send</td><td>Our inbox</td><td>Yes, only what you send</td></tr>
 <tr><td>Crash reports and app usage you choose to share with developers</td><td>Apple</td><td>Yes, in anonymous form from Apple</td></tr>
 </tbody>
@@ -64,16 +64,10 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 
 <h2>4. Purchases and Subscriptions</h2>
 <p>Payments are handled by Apple. We never receive your name, email, Apple ID or payment card.</p>
-<p>To know whether you have Pro, the app uses RevenueCat, Inc., a subscription management service. RevenueCat receives:</p>
-<ul>
-<li>a random, anonymous app user ID created by the app,</li>
-<li>your purchase and subscription history for this app (product, price, currency, dates, offer codes redeemed, renewals, cancellations, refunds) from Apple,</li>
-<li>basic technical information needed to deliver the service, such as app version, iOS version, device model, country or storefront, language, and the IP address of the connection.</li>
-</ul>
-<p>We use this only to unlock Pro, restore purchases, and understand how many people subscribe. We do not turn on RevenueCat's optional device identifier collection or ad attribution, and the app never asks for the advertising identifier (IDFA). RevenueCat processes this information on our behalf under its own <a href="https://www.revenuecat.com/privacy">privacy policy</a>.</p>
+<p>To know whether you have Pro, the app asks Apple's StoreKit on your iPhone. No other company is involved, and the app never asks for the advertising identifier (IDFA). Apple gives us sales reports, such as how many people subscribed in each country, that do not identify you.</p>
 
 <h2>5. Support Emails</h2>
-<p>If you tap Contact Support in Settings, the app opens your own email app with a message to applicationfactorysupport@gmail.com. Nothing is sent unless you press Send. The message includes a short footer so we can help: the app version and build, your iOS version, and your Support ID (the anonymous purchase ID from section 4). It does not include your wear data or photos. You can edit or delete the footer before sending.</p>
+<p>If you tap Contact Support in Settings, the app opens your own email app with a message to applicationfactorysupport@gmail.com. Nothing is sent unless you press Send. The message includes a short footer so we can help: the app version and build and your iOS version. It does not include your wear data or photos. You can edit or delete the footer before sending.</p>
 <p>When you email us, we receive your email address and whatever you write or attach. We use it only to answer you and fix the app. We may use an AI assistant, Claude by Anthropic, to sort and summarize support emails and reproduce bugs. It processes the email content on our behalf under Anthropic's privacy terms. Support emails are kept in a Gmail account (Google) and deleted 24 months after the issue is closed.</p>
 
 <h2>6. Crash Reports and Diagnostics From Apple</h2>
@@ -87,7 +81,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 
 <h2>9. Why We Can Use This Information (EU, UK and Israel)</h2>
 <ul>
-<li>Purchase data (RevenueCat, Apple): needed to perform our contract with you, which is giving you the Pro features you paid for.</li>
+<li>Purchase data (Apple): needed to perform our contract with you, which is giving you the Pro features you paid for.</li>
 <li>Support emails: needed to answer your request, and our legitimate interest in fixing the app.</li>
 <li>Anonymous crash reports from Apple: your consent given in iOS Settings, and our legitimate interest in a working app.</li>
 </ul>
@@ -95,17 +89,17 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 <h2>10. How Long We Keep Information</h2>
 <ul>
 <li>Data on your iPhone: until you delete it. In the app, Settings &gt; Delete All Data deletes your wear history, photos and settings from your iPhone. Deleting the app removes them too. A copy inside an iPhone backup stays until that backup is replaced or deleted.</li>
-<li>Purchase records at RevenueCat: for as long as needed to provide and verify your purchases, and as required by tax and accounting law.</li>
+<li>Purchase records: kept by Apple under its own privacy policy. We receive only sales reports that do not identify you.</li>
 <li>Support emails: see section 5.</li>
 </ul>
 
 <h2>11. Your Rights</h2>
-<p>Depending on where you live (for example the EU or UK under the GDPR, Israel under the Protection of Privacy Law, Japan under the APPI, or California under the CCPA), you can ask to access, correct, delete or receive a copy of the personal information we hold about you, object to or restrict its use, and withdraw consent. Because we hold almost nothing about you, most requests can be handled by you directly in the app (for example Export My Data or Delete All Data) or in iOS Settings. For purchase data, write to <a href="mailto:applicationfactorysupport@gmail.com">applicationfactorysupport@gmail.com</a> and include your Support ID (Settings &gt; Support ID in the app; tap it to copy), since we have no other way to find your record.</p>
+<p>Depending on where you live (for example the EU or UK under the GDPR, Israel under the Protection of Privacy Law, Japan under the APPI, or California under the CCPA), you can ask to access, correct, delete or receive a copy of the personal information we hold about you, object to or restrict its use, and withdraw consent. Because we hold almost nothing about you, most requests can be handled by you directly in the app (for example Export My Data or Delete All Data) or in iOS Settings. Your purchase records are held by Apple: you can see them in your Apple Account purchase history and ask Apple about them.</p>
 <p>You can also complain to your local data protection authority. In Israel this is the Privacy Protection Authority. In the EU, the authority in your country.</p>
 <p>We do not sell personal information and do not share it for cross-context behavioral advertising.</p>
 
 <h2>12. International Transfers</h2>
-<p>RevenueCat is based in the United States and may process purchase data there. Where required, transfers rely on the EU Standard Contractual Clauses or an adequacy decision.</p>
+<p>The app does not send your information to us or to other companies. Support emails you send are stored by Google and may be processed by Anthropic, both of which may process them in the United States. Where required, transfers rely on the EU Standard Contractual Clauses or an adequacy decision.</p>
 
 <h2>13. Children</h2>
 <p>The app has no account and does not ask for name, age or email. It is used by teenagers in orthodontic treatment as well as adults. It is not directed at children under 13, and we do not knowingly collect personal information from them. If you are under the age of digital consent where you live (13 to 16 in the EU depending on the country), ask a parent or guardian before buying Pro or sending us an email.</p>

@@ -33,7 +33,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 <main>
 <nav><a href="/">Application Factory</a> / Smilelapse</nav>
 <h1>Smilelapse Privacy Policy</h1>
-<p class="meta">Effective Date: December 7, 2026</p>
+<p class="meta">Effective Date: December 13, 2026</p>
 <p>Smilelapse ("the app") is made by Application Factory, an independent developer ("we", "us"). This policy explains what happens to your information when you use the app. The short version: we do not run servers, we do not ask you to create an account, and we cannot see your wear times, tray schedule or smile photos.</p>
 <p>Use of the app is covered by Apple's standard <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>.</p>
 
@@ -47,10 +47,11 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 <tr><td>Face position used to line up photos</td><td>Processed on your iPhone only, not stored</td><td>No</td></tr>
 <tr><td>Purchase and subscription status</td><td>Apple</td><td>Only as Apple sales totals, without your name or email</td></tr>
 <tr><td>Support emails you choose to send</td><td>Our inbox</td><td>Yes, only what you send</td></tr>
+<tr><td>Anonymous app use (for example which screens are opened), with the iPhone model, iOS and app version and language</td><td>TelemetryDeck, our analytics service (EU)</td><td>Only as totals and charts, never per person</td></tr>
 <tr><td>Crash reports and app usage you choose to share with developers</td><td>Apple</td><td>Yes, in anonymous form from Apple</td></tr>
 </tbody>
 </table></div>
-<p>We do not use advertising, ad tracking, analytics SDKs or third-party login. We do not sell or share your information for advertising.</p>
+<p>We do not use advertising, ad tracking or third-party login. The one analytics service the app uses, TelemetryDeck, counts anonymous app use (section 7). We do not sell or share your information for advertising.</p>
 
 <h2>2. Information That Stays on Your Device</h2>
 <p><strong>Wear and Tray Data.</strong> When you tap Trays Out or Trays In, the app saves the time on your iPhone. It also saves your daily goal (for example 22 hours), when your day starts, your reminder settings, meal times and your tray schedule. Widgets, the Live Activity and Shortcuts read a copy of this data stored in a shared container on your iPhone.</p>
@@ -64,7 +65,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 
 <h2>4. Purchases and Subscriptions</h2>
 <p>Payments are handled by Apple. We never receive your name, email, Apple ID or payment card.</p>
-<p>To know whether you have Pro, the app asks Apple's StoreKit on your iPhone. No other company is involved, and the app never asks for the advertising identifier (IDFA). Apple gives us sales reports, such as how many people subscribed in each country, that do not identify you.</p>
+<p>To know whether you have Pro, the app asks Apple's StoreKit on your iPhone. No other company is involved in that check, and the app never asks for the advertising identifier (IDFA). Apple gives us sales reports, such as how many people subscribed in each country, that do not identify you. When you start a free trial or buy Pro, the app also sends an anonymous signal with the plan name only (for example Yearly), without the price, your Apple ID or the receipt (section 7).</p>
 
 <h2>5. Support Emails</h2>
 <p>If you tap Contact Support in Settings, the app opens your own email app with a message to applicationfactorysupport@gmail.com. Nothing is sent unless you press Send. The message includes a short footer so we can help: the app version and build and your iOS version. It does not include your wear data or photos. You can edit or delete the footer before sending.</p>
@@ -73,49 +74,57 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:v
 <h2>6. Crash Reports and Diagnostics From Apple</h2>
 <p>If you agreed in iOS Settings to share analytics with app developers, Apple may send us crash reports and basic usage statistics (for example, how many people opened the app). Apple provides these in a form that does not identify you. You can change this in iOS Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements.</p>
 
-<h2>7. Health Information</h2>
+<h2>7. Anonymous Usage Statistics</h2>
+<p>To learn which parts of the app help people and where they get stuck, the app sends anonymous usage signals to TelemetryDeck, an analytics service built for privacy by TelemetryDeck GmbH in Augsburg, Germany. A signal names one thing that happened, for example: a setup step was shown, setup was finished, the Pro page was shown, a plan was chosen, a free trial was started or Pro was bought, a tab was opened, a smile photo was taken, a time-lapse video or a PDF report was exported. TelemetryDeck also counts when the app is opened and on how many days it is used.</p>
+<p>Each signal carries basic technical details: the app version, the iPhone model, the iOS version, the language, region and time zone, and display settings such as text size and dark mode.</p>
+<p>Signals never contain your wear times, tray numbers or schedule, photos, the name you gave the tooth, your name, email, Apple ID, payment details or anything you type. To count people without knowing who they are, the app uses the random identifier iOS gives each app on your iPhone, not the advertising identifier. It is salted and hashed on your iPhone and hashed again by TelemetryDeck when the signal arrives, so it cannot be turned back into your iPhone's identifier. It is not linked to you and not used to track you across apps or websites. TelemetryDeck hosts the signals in the EU and shows us only totals and charts.</p>
+<p>You can switch this off at any time in the app: Settings &gt; Privacy &gt; Share Anonymous Analytics. From then on the app sends nothing to TelemetryDeck. If you used Smilelapse before version 1.1.1, the switch starts off and nothing is sent until you turn it on.</p>
+
+<h2>8. Health Information</h2>
 <p>Wear time of an orthodontic aligner and photos of your teeth can be health-related information. This information stays on your iPhone. We do not receive it, process it, or share it with anyone, including your orthodontist, an insurer or an employer.</p>
 
-<h2>8. Sharing and Exports</h2>
+<h2>9. Sharing and Exports</h2>
 <p>When you export a time-lapse video, share a photo, or use Settings &gt; Export My Data (CSV) to export your wear history, you choose where it goes using the iOS share sheet. Once shared, the receiving app or person controls it under their own policy.</p>
 
-<h2>9. Why We Can Use This Information (EU, UK and Israel)</h2>
+<h2>10. Why We Can Use This Information (EU, UK and Israel)</h2>
 <ul>
 <li>Purchase data (Apple): needed to perform our contract with you, which is giving you the Pro features you paid for.</li>
 <li>Support emails: needed to answer your request, and our legitimate interest in fixing the app.</li>
 <li>Anonymous crash reports from Apple: your consent given in iOS Settings, and our legitimate interest in a working app.</li>
+<li>Anonymous usage statistics (TelemetryDeck): our legitimate interest in learning which features help and fixing what confuses people. You can object at any time with the switch in section 7.</li>
 </ul>
 
-<h2>10. How Long We Keep Information</h2>
+<h2>11. How Long We Keep Information</h2>
 <ul>
 <li>Data on your iPhone: until you delete it. In the app, Settings &gt; Delete All Data deletes your wear history, photos and settings from your iPhone. Deleting the app removes them too. A copy inside an iPhone backup stays until that backup is replaced or deleted.</li>
 <li>Purchase records: kept by Apple under its own privacy policy. We receive only sales reports that do not identify you.</li>
+<li>Anonymous usage statistics: kept by TelemetryDeck as signals that cannot be linked to you. We look at them only as totals.</li>
 <li>Support emails: see section 5.</li>
 </ul>
 
-<h2>11. Your Rights</h2>
-<p>Depending on where you live (for example the EU or UK under the GDPR, Israel under the Protection of Privacy Law, Japan under the APPI, or California under the CCPA), you can ask to access, correct, delete or receive a copy of the personal information we hold about you, object to or restrict its use, and withdraw consent. Because we hold almost nothing about you, most requests can be handled by you directly in the app (for example Export My Data or Delete All Data) or in iOS Settings. Your purchase records are held by Apple: you can see them in your Apple Account purchase history and ask Apple about them.</p>
+<h2>12. Your Rights</h2>
+<p>Depending on where you live (for example the EU or UK under the GDPR, Israel under the Protection of Privacy Law, Japan under the APPI, or California under the CCPA), you can ask to access, correct, delete or receive a copy of the personal information we hold about you, object to or restrict its use, and withdraw consent. Because we hold almost nothing about you, most requests can be handled by you directly in the app (for example Export My Data or Delete All Data) or in iOS Settings. Your purchase records are held by Apple: you can see them in your Apple Account purchase history and ask Apple about them. Usage statistics are anonymous, so we cannot find the ones from your iPhone; switching off the analytics switch (section 7) stops them.</p>
 <p>You can also complain to your local data protection authority. In Israel this is the Privacy Protection Authority. In the EU, the authority in your country.</p>
 <p>We do not sell personal information and do not share it for cross-context behavioral advertising.</p>
 
-<h2>12. International Transfers</h2>
-<p>The app does not send your information to us or to other companies. Support emails you send are stored by Google and may be processed by Anthropic, both of which may process them in the United States. Where required, transfers rely on the EU Standard Contractual Clauses or an adequacy decision.</p>
+<h2>13. International Transfers</h2>
+<p>Anonymous usage statistics go to TelemetryDeck, which hosts them in the EU. Support emails you send are stored by Google and may be processed by Anthropic, both of which may process them in the United States. Where required, transfers rely on the EU Standard Contractual Clauses or an adequacy decision.</p>
 
-<h2>13. Children</h2>
+<h2>14. Children</h2>
 <p>The app has no account and does not ask for name, age or email. It is used by teenagers in orthodontic treatment as well as adults. It is not directed at children under 13, and we do not knowingly collect personal information from them. If you are under the age of digital consent where you live (13 to 16 in the EU depending on the country), ask a parent or guardian before buying Pro or sending us an email.</p>
 
-<h2>14. Security</h2>
+<h2>15. Security</h2>
 <p>Your data is protected by iOS app sandboxing and by your device passcode and encryption. The optional Face ID for Smile lock adds a second step before photos are shown. No method is perfect, so keep your iPhone and Apple ID secured.</p>
 
-<h2>15. Changes</h2>
+<h2>16. Changes</h2>
 <p>If we change this policy, we will update the effective date above and, for important changes, tell you in the app before they take effect.</p>
 
-<h2>16. Health Disclaimer</h2>
+<h2>17. Health Disclaimer</h2>
 <p><strong>Not medical advice.</strong> Smilelapse is a personal tracker. It records the times you enter, shows totals, sends reminders and makes photo time-lapses. It is not a medical device, does not measure tooth movement and does not replace your orthodontist or dentist.</p>
 <p>Your orthodontist's instructions always come first. Your wear goal and tray schedule are what you enter, not advice from us. Totals are only as accurate as your taps and your iPhone's clock. Reminders can be late or silenced by iOS, Focus modes or battery settings, so don't rely on the app as your only reminder. Photos are not a clinical record.</p>
 <p>Smilelapse is not responsible for how long you wear your aligners, lost or misplaced trays, missed or late reminders, swapping trays early or late, or the results of your treatment, to the extent the law allows.</p>
 
-<h2>17. Contact</h2>
+<h2>18. Contact</h2>
 <p>Application Factory<br><a href="mailto:applicationfactorysupport@gmail.com">applicationfactorysupport@gmail.com</a><br>Or tap Contact Support in the app's Settings.</p>
 <footer><a href="/smilelapse/privacy.html">Privacy Policy</a> &middot; <a href="/smilelapse/support.html">Support</a> &middot; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> &middot; <a href="/smilelapse/accessibility.html">Accessibility</a> &middot; <a href="/">Application Factory</a></footer>
 </main>
